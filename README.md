@@ -114,3 +114,11 @@ on failure.
 Nginx setup, installing the auto-deploy timer, Keycloak/Grafana on the server, and the
 demo data seed: [Deployment](https://github.com/Elhan-Salaji/OccuPi/wiki/Deployment)
 on the wiki.
+
+## License
+
+OccuPi is released under the MIT License, see [LICENSE](LICENSE).
+
+The radar configuration files in `raspberry/chirp_configs/` are based on Texas
+Instruments examples. They are not covered by the MIT License and remain under
+TI's own license terms.

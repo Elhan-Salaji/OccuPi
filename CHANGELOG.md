@@ -7,6 +7,11 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- MIT license for the project (#353), with a License section in the README. The
+  radar configuration files based on Texas Instruments examples are excluded and
+  remain under TI's own terms (#355).
+
 ## [1.0.0] - 2026-07-31
 
 Second full release. Adds bulk CSV import/export for rooms, folds the
